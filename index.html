@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Attendance System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Attendance System</h1>
+        <p>Manage and Track Student Attendance</p>
+    </header>
+
+    <main class="container">
+
+        <h2>Dashboard</h2>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="stat-card present">
+                <h3>Present</h3>
+                <p id="presentStudents">0</p>
+            </div>
+
+            <div class="stat-card absent">
+                <h3>Absent</h3>
+                <p id="absentStudents">0</p>
+            </div>
+        </div>
+
+        <section class="form-section">
+            <h2>Add Student</h2>
+
+            <input type="text" id="studentName"
+                placeholder="Enter Student Name">
+
+            <input type="text" id="registerNumber"
+                placeholder="Enter Register Number">
+
+            <button onclick="addStudent()">Add Student</button>
+        </section>
+
+        <section class="attendance-section">
+            <h2>Attendance Records</h2>
+
+            <input type="text" id="searchStudent"
+                placeholder="Search Student..."
+                oninput="displayStudents()">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Student Name</th>
+                            <th>Register Number</th>
+                            <th>Attendance</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Student Attendance System</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
